@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSM2 WWTP Simulator Visualization</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+            padding: 10px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .description {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            border-left: 4px solid #3498db;
+        }
+        .summary {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .summary-box {
+            flex: 1;
+            min-width: 250px;
+            background-color: #e8f4fd;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #bde0fe;
+        }
+        .summary-box h3 {
+            margin-top: 0;
+            color: #2980b9;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BSM2 Wastewater Treatment Plant Simulator Visualization</h1>
+        
+        <div class="description">
+            <p>This visualization demonstrates the <strong>Benchmark Simulation Model No. 2 (BSM2)</strong> for wastewater treatment plants (WWTP). The BSM2 is a comprehensive benchmark model used in the water industry to evaluate control strategies and operational improvements in wastewater treatment facilities.</p>
+        </div>
+        
+        <h2>WWTP Layout</h2>
+        <div class="image-container">
+            <img src="bsm2_wwtp_layout.png" alt="BSM2 WWTP Layout">
+            <p><em>Layout of the BSM2 wastewater treatment plant showing the primary clarifier, five biological reactor tanks, secondary clarifier, and sludge return system.</em></p>
+        </div>
+        
+        <div class="description">
+            <p>The BSM2 WWTP includes:</p>
+            <ul>
+                <li><strong>Primary Clarifier</strong>: Removes settleable solids from influent wastewater</li>
+                <li><strong>Five Biological Reactors</strong>: Perform carbon oxidation, nitrification, and denitrification</li>
+                <li><strong>Secondary Clarifier</strong>: Separates treated water from biological solids</li>
+                <li><strong>Return Activated Sludge (RAS)</strong>: Returns biological solids to the process</li>
+                <li><strong>Waste Activated Sludge (WAS)</strong>: Removes excess biological solids</li>
+            </ul>
+        </div>
+        
+        <h2>Performance Metrics Over Time</h2>
+        <div class="image-container">
+            <img src="bsm2_wwtp_performance.png" alt="BSM2 WWTP Performance">
+            <p><em>Performance metrics showing effluent COD, ammonia levels, and biomass concentration over a 7-day simulation period.</em></p>
+        </div>
+        
+        <div class="summary">
+            <div class="summary-box">
+                <h3>COD Removal</h3>
+                <p>Chemical Oxygen Demand (COD) is reduced from approximately 300 mg/L in the influent to below 50 mg/L in the effluent, meeting discharge standards.</p>
+            </div>
+            <div class="summary-box">
+                <h3>Nitrogen Removal</h3>
+                <p>Ammonia (NH4-N) is reduced from approximately 40 mg/L in the influent to below 5 mg/L in the effluent through nitrification processes.</p>
+            </div>
+            <div class="summary-box">
+                <h3>Biomass Management</h3>
+                <p>Mixed liquor suspended solids (MLSS) are maintained at optimal levels to ensure effective biological treatment throughout the process.</p>
+            </div>
+        </div>
+        
+        <h2>Process Profiles and Tank Volumes</h2>
+        <div class="image-container">
+            <img src="bsm2_wwtp_processes.png" alt="BSM2 WWTP Processes">
+            <p><em>Process profiles showing COD and nitrogen reduction through the treatment process, along with tank volumes and oxygen profiles.</em></p>
+        </div>
+        
+        <div class="description">
+            <p>The BSM2 model simulates a complete wastewater treatment process including primary clarification, biological nutrient removal, and secondary clarification. This benchmark model is used to evaluate control strategies and operational improvements in real-world wastewater treatment facilities.</p>
+        </div>
+        
+        <div class="footer">
+            <p>BSM2 WWTP Simulator Visualization | Created with Python and Matplotlib</p>
+        </div>
+    </div>
+</body>
+</html>
